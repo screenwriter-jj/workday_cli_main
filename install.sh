@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-REPO="YOUR_GITHUB_USERNAME/workday_cli"   # <-- update this to your repo
+REPO="screenwriter-jj/workday_cli"   # <-- update this to your repo
 VERSION="v0.0.9"                          # <-- update this to match your release tag
 BINARY_URL="https://github.com/${REPO}/releases/download/${VERSION}/workday_cli"
 SKILL_URL="https://raw.githubusercontent.com/${REPO}/main/SKILL.md"
